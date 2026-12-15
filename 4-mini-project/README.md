@@ -87,7 +87,7 @@ Summary: 12 of 12 tests passed.
 
 ## 8. Live app link
 
-[Paste your Streamlit Community Cloud link here]
+https://antaraminiproject44611021-xyhcvmdudy44ta8uukhhxl.streamlit.app/
 
 ## 9. Project demo
 
