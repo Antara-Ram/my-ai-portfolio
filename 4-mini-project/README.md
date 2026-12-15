@@ -50,18 +50,18 @@ Full details are in `test-log.md`.
 
 | # | Test | Result |
 |---|------|--------|
-| 1 | Sample CSV loads | [Pass/Fail] |
-| 2 | Empty CSV | [Pass/Fail] |
-| 3 | Missing column | [Pass/Fail] |
-| 4 | Not a CSV file | [Pass/Fail] |
-| 5 | Invalid satisfaction value | [Pass/Fail] |
-| 6 | Propose themes (5–8) | [Pass/Fail] |
-| 7 | Assigned totopenai/gpt-oss-20bal = uploaded total | [Pass/Fail] |
-| 8 | One-word answer | [Pass/Fail] |
-| 9 | Answer that fits two themes | [Pass/Fail] |
-| 10 | Wrong or missing API key | [Pass/Fail] |
-| 11 | Privacy cleaning | [Pass/Fail] |
-| 12 | Report with one quote per theme | [Pass/Fail] |
+| 1 | Sample CSV loads | [Pass] |
+| 2 | Empty CSV | [Pass] |
+| 3 | Missing column | [Pass] |
+| 4 | Not a CSV file | [Pass] |
+| 5 | Invalid satisfaction value | [Pass] |
+| 6 | Propose themes (5–8) | [Pass] |
+| 7 | Assigned totopenai/gpt-oss-20bal = uploaded total | [Pass] |
+| 8 | One-word answer | [Pass] |
+| 9 | Answer that fits two themes | [Pass] |
+| 10 | Wrong or missing API key | [Pass] |
+| 11 | Privacy cleaning | [Pass] |
+| 12 | Report with one quote per theme | [Pass] |
 
 Summary: 12 of 12 tests passed.
 
