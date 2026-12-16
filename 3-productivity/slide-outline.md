@@ -1,6 +1,7 @@
 # Slide Outline: AI-37 Survey Response Theme Analyzer
 
-6 slides, about 12 minutes. Audience: trainer and evaluators.
+Total Slide : 6 slides 
+Total Time : 12 minutes
 
 | # | Slide | Key points | Time |
 |---|-------|-----------|------|
