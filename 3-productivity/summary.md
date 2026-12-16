@@ -2,7 +2,7 @@
 
 ## Summary
 
-The Survey Response Theme Analyzer is a Streamlit app that turns open-ended survey answers into themes, counts and quotes. It uses the Groq API (`openai/gpt-oss-120b`, prompt `assign_v2`) to label themes, and pandas does every count. In my run, 174 answers were grouped into 8 approved themes plus "Other", and every answer was assigned (174 = 174). The largest theme was Facility Maintenance with 28 answers. Personal details are removed before any text goes to the AI. Manual agreement on 20 checked assignments: v1 [TO FILL]%, v2 [TO FILL]%.
+The Survey Response Theme Analyzer is a Streamlit app that turns open-ended survey answers into themes, counts and quotes. It uses the Groq API (`openai/gpt-oss-120b`, prompt `assign_v2`) to label themes, and pandas does every count. In my run, 174 answers were grouped into 8 approved themes plus "Other", and every answer was assigned (174 = 174). The largest theme was Facility Maintenance with 28 answers. Personal details are removed before any text goes to the AI. Manual agreement on 20 checked assignments: v1 85%, v2 100%.
 
 ## What I verified
 
