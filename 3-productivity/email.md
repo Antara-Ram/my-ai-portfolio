@@ -10,7 +10,7 @@ Respected Sir,
 I am submitting my AI-37 mini-project, the Survey Response Theme Analyzer, built with Streamlit, the Groq API and pandas. It groups 174 survey answers into approved themes, and my run assigned every answer to one theme (174 = 174). Personal details are removed before the AI is used.
 
 
-GitHub: https://github.com/Antara-Ram/github-templete-kit-----44611021
+GitHub: https://github.com/Antara-Ram/my-ai-portfolio
 
 Live app: https://antaraminiproject44611021-xyhcvmdudy44ta8uukhhxl.streamlit.app/
 
