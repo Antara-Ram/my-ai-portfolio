@@ -74,7 +74,7 @@ Summary: 12 of 12 tests passed.
 | assign_v1 | 85 % |
 | assign_v2 | 100 % |
 
-**Result:** The prompt improvement helped. `assign_v1` achieved 85% agreement, while `assign_v2` achieved 100% agreement on 20 manually checked assignments. `assign_v2` adds two rules: choose the main theme when an answer fits two themes and handle one-word answers correctly. The agreement rate is improved by 15%, showing better consistency and accuracy. The results did not stay the same or get worse; it impoved.
+**Result:** The prompt improvement helped. `assign_v1` achieved 85% agreement, while `assign_v2` achieved 100% agreement on 20 manually checked assignments. `assign_v2` adds two rules: choose the main theme when an answer fits two themes and handle one-word answers correctly. The agreement rate is improved by 15%, showing better consistency and accuracy. The results did not stay the same or get worse; it imporved.
 
 ## 7. Responsible AI checks
 
