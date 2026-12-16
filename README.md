@@ -27,12 +27,12 @@ This repository holds my work from the Generative AI placement training. My mini
 
 | Folder | Link |
 |---|---|
-| [1-prompt-templates/](1-prompt-templates/) | https://github.com/Antara-Ram/github-templete-kit-----44611021/tree/main/1-prompt-templates |
-| [2-ai-coding/](2-ai-coding/) | https://github.com/Antara-Ram/github-templete-kit-----44611021/tree/main/2-ai-coding |
-| [3-productivity/](3-productivity/) | https://github.com/Antara-Ram/github-templete-kit-----44611021/tree/main/3-productivity |
-| [4-mini-project/](4-mini-project/) | https://github.com/Antara-Ram/github-templete-kit-----44611021/tree/main/4-mini-project |
-| [day1/](day1/) | https://github.com/Antara-Ram/github-templete-kit-----44611021/tree/main/day1 |
-| [5-reflection.md](5-reflection.md) | https://github.com/Antara-Ram/github-templete-kit-----44611021/blob/main/5-reflection.md |
+| [1-prompt-templates/](1-prompt-templates/) | https://github.com/Antara-Ram/my-ai-portfolio/tree/main/1-prompt-templates |
+| [2-ai-coding/](2-ai-coding/) | https://github.com/Antara-Ram/my-ai-portfolio/tree/main/2-ai-coding |
+| [3-productivity/](3-productivity/) | https://github.com/Antara-Ram/my-ai-portfolio/tree/main/3-productivity |
+| [4-mini-project/](4-mini-project/) | https://github.com/Antara-Ram/my-ai-portfolio/tree/main/4-mini-project |
+| [day1/](day1/) | https://github.com/Antara-Ram/my-ai-portfolio/tree/main/day1 |
+| [5-reflection.md](5-reflection.md) | https://github.com/Antara-Ram/my-ai-portfolio/blob/main/5-reflection.md |
 
 ## How to run the project
 
