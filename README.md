@@ -21,15 +21,16 @@ This repository holds my work from the Generative AI placement training. My mini
 - **Testing**: test cases, edge cases and a test log
 - **Git and GitHub**: committing, keeping secrets out of the repo, documentation
 
-## Folders and what to do in each
+## Folders and  link for each
 
-| Folder | What it is and what to do there |
+| Folder | Link |
 |---|---|
-| [1-prompt-templates/](1-prompt-templates/) | Reusable prompts for mini-projects (Project Mentor, System Design Mentor, Presentation Mentor). Copy one, fill in the brackets and paste it into a new chat. |
-| [2-ai-coding/](2-ai-coding/) | [TO FILL: one line on your AI-assisted coding work] |
-| [3-productivity/](3-productivity/) | An AI-made summary, a submission email and a slide outline, each with a note on what I verified. |
-| [4-mini-project/](4-mini-project/) | The AI-37 Survey Response Theme Analyzer. Open its README, install the requirements and run `streamlit run app.py`. |
-| [day1/](day1/) | [TO FILL: one line on your day 1 work] |
+| [1-prompt-templates/](1-prompt-templates/) | https://github.com/Antara-Ram/github-templete-kit-----44611021/tree/main/1-prompt-templates |
+| [2-ai-coding/](2-ai-coding/) | https://github.com/Antara-Ram/github-templete-kit-----44611021/tree/main/2-ai-coding |
+| [3-productivity/](3-productivity/) | https://github.com/Antara-Ram/github-templete-kit-----44611021/tree/main/3-productivity |
+| [4-mini-project/](4-mini-project/) | https://github.com/Antara-Ram/github-templete-kit-----44611021/tree/main/4-mini-project |
+| [day1/](day1/) | https://github.com/Antara-Ram/github-templete-kit-----44611021/tree/main/day1 |
+| [5-reflection.md](5-reflection.md) | https://github.com/Antara-Ram/github-templete-kit-----44611021/blob/main/5-reflection.md |
 
 ## How to run the project
 
