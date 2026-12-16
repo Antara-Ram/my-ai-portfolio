@@ -15,7 +15,8 @@ Author: Antara Ram (Reg No. 44611021)
 - **Missing file:** the app crashed with `ModuleNotFoundError: No module named 'core'` because the code was split into two files and I only had one of them.
 - **Wrong assumption about data:** the first draft assumed 180 synthetic rows. My real file had 174 answers, so I corrected the slides and README.
 - **Privacy limits:** the regex cleaning removes emails, @handles, phone numbers and titled names, but it can miss plain names. The AI could not fully solve this.
-- **It cannot judge its own quality:** the AI's labels need a human check. Agreement from my manual check of 20 assignments: v1 = 85%, v2 = 100%. Did the prompt change help? [TO FILL: honest result].
+- **It cannot judge its own quality:** the AI's labels need a human check. Agreement from my manual check of 20 assignments: v1 = 85%, v2 = 100%. Did the prompt change help?
+  YES, The prompt improvement helped. assign_v1 achieved 85% agreement, while assign_v2 achieved 100% agreement on 20 manually checked assignments. assign_v2 adds two rules: choose the main theme when an answer fits two themes and handle one-word answers correctly. The agreement rate is improved by 15%, showing better consistency and accuracy. The results did not stay the same or get worse; it imporved.
 
 ## What I learned
 
