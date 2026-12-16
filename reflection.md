@@ -1,6 +1,5 @@
 # Reflection: AI-37 Survey Response Theme Analyzer
 
-Author: Antara Ram (Reg No. 44611021)
 
 ## What AI did well
 
