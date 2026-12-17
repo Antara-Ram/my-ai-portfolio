@@ -4,10 +4,8 @@
 
 ## Weak prompt (before)
 ```
-paste the original prompt here
+explain about javelin sport.
 ```
-1. get a simple explanation of how stok market works for first year students.
-weak prompt :explain about javelin sport.
 
 ## Improved prompt (after)
 ```
