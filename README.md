@@ -4,7 +4,7 @@
 
 **Reg No.:** 44611021
 
-**Course:** Generative AI, Placement Training Programme, T.I.M.E. (Triumphant Institute of Management Education)
+**Course:** B.E CSE - AIML
 
 ## About
 
