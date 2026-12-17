@@ -49,7 +49,8 @@ FORMAT / AUDIENCE / TONE: One short paragraph, then 4 bullet points (javelin, ru
 ## Honest conclusion
 The improved prompt provided more specific instructions, but it did not improve every tool's performance. ChatGPT and Gemini showed some weaknesses in following the requested format and tone. Copilot performed comparatively well after improvement. The results show that adding more instructions does not always guarantee a better response.
 
-# **Prompt 02: 
+
+# Prompt 02: 
 
 **Task:** Get a simple explanation of how the stock market works for first-year college students.
 
@@ -106,6 +107,7 @@ FORMAT / AUDIENCE / TONE: Start with a short introduction, followed by 5 bullet 
 
 ## **Honest conclusion**
 The improved prompt produced more beginner-friendly and organized explanations. It helped reduce unnecessary technical language. However, the weak prompt could still provide a correct basic explanation. The main improvement was clarity and relevance to the target audience.
+
 
 # Prompt 03:
 
@@ -165,7 +167,8 @@ FORMAT / AUDIENCE / TONE: Provide the complete Java code first, followed by a sa
 ## **Honest conclusion**
 The improved prompt produced more complete and understandable coding solutions. It reduced the chances of missing important requirements. However, the generated code still needs to be compiled and tested before use. The improvement was mainly in completeness and explanation.
 
-# **Prompt 04: **
+
+# Prompt 04: 
 
 **Task:** Summarize a long article into short and understandable points.
 
@@ -223,7 +226,8 @@ FORMAT / AUDIENCE / TONE: Provide a short introduction followed by 5 to 7 bullet
 ## **Honest conclusion**
 The improved prompt gave better control over summary length and structure. Most tools followed the requested format more closely. However, a shorter summary does not always mean a more accurate summary, so important facts should still be checked against the original article.
 
-# **Prompt 05: **
+
+# Prompt 05:
 
 **Task:** Generate an interesting short story about friendship for school students.
 
